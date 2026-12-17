@@ -74,28 +74,16 @@ export const PORTFOLIO_DATA = {
   // 4. WHERE I'VE WORKED (expandable cards)
   experience: [
     {
-      company: "Acme Tech Solutions", // [Replace with Company Name]
-      role: "Software Engineer Intern", // [Replace with your Role]
-      type: "Internship", // "Internship" or "Full-time"
-      dates: "May 2025 – Aug 2025",
-      location: "Remote",
+      company: "Anvenssa AI",
+      role: "AI Engineer Intern",
+      type: "Internship",
+      dates: "March 2026 – September 2026",
+      location: "Shivajinagar, Pune, India",
       expandedByDefault: true,
       bullets: [
-        "Built and shipped responsive React dashboard components used by 5,000+ monthly active users.",
-        "Reduced API response latency by 32% by adding Redis caching and optimizing PostgreSQL queries.",
-        "Collaborated with design and product teams in weekly sprints and wrote unit tests with Jest."
-      ]
-    },
-    {
-      company: "Startup Studio", // [Replace with Company Name]
-      role: "Frontend Developer Intern",
-      type: "Internship",
-      dates: "Dec 2024 – Feb 2025",
-      location: "Pune, India",
-      expandedByDefault: false,
-      bullets: [
-        "Implemented accessible UI flows and dark-mode theming across the core web application.",
-        "Integrated REST APIs with optimistic UI updates and clean error-handling states."
+        "Developed and debugged 5+ browser automation features for Browser Agent, an enterprise automation product, using Python and Playwright.",
+        "Automated the SAP purchase order approval workflow using Python and Playwright, adding input validation, error handling, and retry logic, reducing manual effort by 70%.",
+        "Implemented execution logging and performed root-cause analysis of automation failures, improving workflow success rate."
       ]
     }
   ],
