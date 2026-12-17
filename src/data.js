@@ -141,8 +141,8 @@ export const PORTFOLIO_DATA = {
       tags: ["Python", "LangChain", "ChromaDB", "RAG"],
       githubUrl: "", // Add repository URL when available
       demoUrl: "",
-      screenshot: "assets/images/project-2.svg", // Replace with public/assets/images/project-2.png
-      screenshotAlt: "RAG Chatbot preview"
+      screenshot: "assets/images/project-2.png",
+      screenshotAlt: "RAG Chatbot document question answering interface screenshot"
     },
     {
       title: "Digital Bookshelf",
