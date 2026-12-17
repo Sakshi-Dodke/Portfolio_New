@@ -3,12 +3,12 @@
  * PORTFOLIO DATA CONFIGURATION
  * ============================================================================
  * Edit ONLY this file to update your portfolio text, links, and image paths.
- * Keep your images inside: assets/images/
- * Put your resume PDF at:  assets/resume.pdf (or update profile.resumeUrl)
+ * Keep your images inside: public/assets/images/
+ * Put your resume PDF at:  public/assets/resume.pdf (or update profile.resumeUrl)
  * ============================================================================
  */
 
-window.PORTFOLIO_DATA = {
+export const PORTFOLIO_DATA = {
   // 1. PROFILE HEADER
   profile: {
     name: "Sakshi Dodke",
@@ -20,10 +20,10 @@ window.PORTFOLIO_DATA = {
     ],
     location: "Pune, India", // [Replace with your City, India]
     email: "sakshidodke04@gmail.com",
-    resumeUrl: "assets/resume.pdf", // Place your resume.pdf inside assets/
-    bannerImage: "assets/images/banner.svg", // Replace with assets/images/banner.jpg or .png
+    resumeUrl: "assets/resume.pdf", // Place your resume.pdf inside public/assets/
+    bannerImage: "assets/images/banner.svg", // Replace with public/assets/images/banner.jpg or .png
     bannerAlt: "Abstract purple gradient portfolio banner",
-    profileImage: "assets/images/profile.svg", // Replace with assets/images/profile.jpg or .png
+    profileImage: "assets/images/profile.svg", // Replace with public/assets/images/profile.jpg or .png
     profileAlt: "Portrait of Sakshi Dodke",
     socials: [
       {
@@ -50,7 +50,6 @@ window.PORTFOLIO_DATA = {
   },
 
   // 2. EVERYDAY TOOLKIT (auto-scrolling skill pills)
-  // Supported icon keys or Devicon CDN slugs: any simple text or SVG icon key
   toolkit: [
     { name: "JavaScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" },
     { name: "TypeScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" },
@@ -68,7 +67,7 @@ window.PORTFOLIO_DATA = {
 
   // 3. GITHUB CONTRIBUTIONS
   github: {
-    username: "Sakshi-Dodke", // Used to fetch your public GitHub contribution graph
+    username: "Sakshi-Dodke",
     profileUrl: "https://github.com/Sakshi-Dodke"
   },
 
@@ -78,7 +77,7 @@ window.PORTFOLIO_DATA = {
       company: "Acme Tech Solutions", // [Replace with Company Name]
       role: "Software Engineer Intern", // [Replace with your Role]
       type: "Internship", // "Internship" or "Full-time"
-      dates: "May 2025 – Aug 2025", // [Replace with Dates]
+      dates: "May 2025 – Aug 2025",
       location: "Remote",
       expandedByDefault: true,
       bullets: [
@@ -105,9 +104,9 @@ window.PORTFOLIO_DATA = {
   education: [
     {
       college: "Your University / Institute of Technology", // [Replace with your College]
-      degree: "B.Tech in Computer Science & Engineering", // [Replace with your Degree]
+      degree: "B.Tech in Computer Science & Engineering",
       dates: "2022 – 2026",
-      grade: "CGPA: 8.8 / 10", // [Replace with your GPA / Percentage]
+      grade: "CGPA: 8.8 / 10",
       location: "Pune, India",
       expandedByDefault: true,
       highlights: [
@@ -119,7 +118,6 @@ window.PORTFOLIO_DATA = {
   ],
 
   // 6. THINGS I'VE BUILT (projects grid)
-  // initialVisibleCount controls how many show before clicking "View more projects"
   projectsConfig: {
     initialVisibleCount: 4,
     moreLinkText: "View more projects"
@@ -129,8 +127,8 @@ window.PORTFOLIO_DATA = {
       title: "DevTrack — Issue & Sprint Tracker",
       description: "A lightweight kanban and sprint analytics web app with keyboard shortcuts and real-time updates.",
       tags: ["React", "Node.js", "PostgreSQL", "Tailwind"],
-      githubUrl: "https://github.com/Sakshi-Dodke", // [Replace with repo URL]
-      demoUrl: "https://sakshi-dodke.github.io/Portfolio_New/", // [Replace with live URL or leave "" to hide]
+      githubUrl: "https://github.com/Sakshi-Dodke",
+      demoUrl: "https://sakshi-dodke.github.io/Portfolio_New/",
       screenshot: "assets/images/project-1.svg",
       screenshotAlt: "Screenshot of DevTrack issue and sprint tracker interface"
     },
@@ -153,9 +151,9 @@ window.PORTFOLIO_DATA = {
       screenshotAlt: "Screenshot of API Pulse uptime monitor dashboard"
     },
     {
-      title: "Portfolio Template",
-      description: "Zero-dependency, accessible single-page developer portfolio with dark/light mode and GitHub heatmap.",
-      tags: ["HTML5", "CSS3", "JavaScript"],
+      title: "Portfolio Website",
+      description: "Accessible single-page developer portfolio built with React + Vite, dark/light mode, and GitHub heatmap.",
+      tags: ["React", "Vite", "CSS3"],
       githubUrl: "https://github.com/Sakshi-Dodke/Portfolio_New",
       demoUrl: "https://sakshi-dodke.github.io/Portfolio_New/",
       screenshot: "assets/images/project-4.svg",
@@ -172,13 +170,13 @@ window.PORTFOLIO_DATA = {
     }
   ],
 
-  // 7. ACHIEVEMENTS (photo carousel + expandable award cards)
+  // 7. ACHIEVEMENTS (photo carousel + expandable award list)
   achievementsConfig: {
     initialVisibleCount: 2
   },
   achievements: [
     {
-      title: "1st Place — National Hackathon", // [Replace with your Award]
+      title: "1st Place — National Hackathon",
       issuer: "TechFest 2025",
       date: "Mar 2025",
       description: "Built an AI-assisted accessibility checker in 24 hours out of 120+ participating teams.",
@@ -206,8 +204,8 @@ window.PORTFOLIO_DATA = {
   // 8. COMMUNITY WORK (photo carousel + expandable cards)
   community: [
     {
-      role: "Technical Lead", // [Replace with your Role]
-      organization: "Google Developer Groups on Campus", // [Replace with Org]
+      role: "Technical Lead",
+      organization: "Google Developer Groups on Campus",
       dates: "Aug 2024 – Present",
       expandedByDefault: true,
       description: [
@@ -237,7 +235,7 @@ window.PORTFOLIO_DATA = {
       title: "Designing Accessible Dark Mode Themes Without Losing Contrast",
       readTime: "4 min read",
       tags: ["CSS", "Accessibility", "UI"],
-      url: "https://medium.com/", // [Replace with your article URL]
+      url: "https://medium.com/",
       thumbnail: "assets/images/article-1.svg",
       thumbnailAlt: "Cover illustration for article on accessible dark mode"
     },
@@ -245,7 +243,7 @@ window.PORTFOLIO_DATA = {
       title: "What I Learned Optimizing Slow PostgreSQL Queries in Production",
       readTime: "6 min read",
       tags: ["Backend", "PostgreSQL", "Performance"],
-      url: "https://medium.com/", // [Replace with your article URL]
+      url: "https://medium.com/",
       thumbnail: "assets/images/article-2.svg",
       thumbnailAlt: "Cover illustration for article on PostgreSQL optimization"
     }
