@@ -4,7 +4,7 @@
  * ============================================================================
  * Edit ONLY this file to update your portfolio text, links, and image paths.
  * Keep your images inside: public/assets/images/
- * Put your resume PDF at:  public/assets/resume.pdf (or update profile.resumeUrl)
+ * Put your resume PDF at:  public/assets/resume.pdf
  * ============================================================================
  */
 
@@ -13,16 +13,16 @@ export const PORTFOLIO_DATA = {
   profile: {
     name: "Sakshi Dodke",
     handle: "/sakshi-dodke",
-    role: "Full Stack Developer", // [Replace with your target role]
+    role: "Computer Engineering Graduate",
     bio: [
-      "Building clean, accessible web applications and scalable backend systems.",
-      "Passionate about developer experience, open source, and thoughtful UI engineering."
+      "A Computer Engineering graduate with hands-on experience in Python, Java, SQL and full-stack development,",
+      "with strong DSA and OOP fundamentals."
     ],
-    location: "Pune, India", // [Replace with your City, India]
+    location: "Pune, Maharashtra, India",
     email: "sakshidodke04@gmail.com",
-    resumeUrl: "assets/resume.pdf", // Place your resume.pdf inside public/assets/
+    resumeUrl: "assets/resume.pdf",
     bannerImage: "assets/images/banner.svg", // Replace with public/assets/images/banner.jpg or .png
-    bannerAlt: "Abstract purple gradient portfolio banner",
+    bannerAlt: "Portfolio banner",
     profileImage: "assets/images/profile.svg", // Replace with public/assets/images/profile.jpg or .png
     profileAlt: "Portrait of Sakshi Dodke",
     socials: [
@@ -33,36 +33,44 @@ export const PORTFOLIO_DATA = {
       },
       {
         label: "LinkedIn",
-        url: "https://www.linkedin.com/in/sakshi-dodke", // [Replace with your LinkedIn URL]
+        url: "https://www.linkedin.com/in/sakshi-dodke",
         icon: "linkedin"
       },
       {
-        label: "Twitter",
-        url: "https://x.com/yourhandle", // [Optional: remove this item if not needed]
-        icon: "twitter"
-      },
-      {
-        label: "Medium",
-        url: "https://medium.com/@yourhandle", // [Optional: remove this item if not needed]
-        icon: "medium"
+        label: "LeetCode",
+        url: "https://leetcode.com/u/Sakshi_Dodke15",
+        icon: "leetcode"
       }
     ]
   },
 
-  // 2. EVERYDAY TOOLKIT (auto-scrolling skill pills)
+  // 2. EVERYDAY TOOLKIT (auto-scrolling skill pills from resume Technical Skills)
   toolkit: [
-    { name: "JavaScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" },
-    { name: "TypeScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" },
     { name: "Python", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" },
-    { name: "React", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" },
-    { name: "Node.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" },
+    { name: "Java", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" },
+    { name: "C++", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" },
+    { name: "SQL", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" },
+    { name: "JavaScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" },
+    { name: "HTML", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" },
+    { name: "CSS", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" },
+    { name: "React.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" },
     { name: "Next.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" },
-    { name: "Tailwind CSS", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" },
-    { name: "PostgreSQL", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" },
+    { name: "Flask", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" },
+    { name: "Playwright", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" },
+    { name: "LangChain" },
+    { name: "MySQL", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" },
     { name: "MongoDB", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" },
-    { name: "Docker", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" },
+    { name: "ChromaDB" },
+    { name: "REST APIs" },
+    { name: "LLMs" },
+    { name: "RAG" },
+    { name: "AI Agents" },
+    { name: "Multi-Agent Systems" },
+    { name: "Vector Databases" },
     { name: "Git", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" },
-    { name: "AWS", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" }
+    { name: "GitHub", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" },
+    { name: "JIRA", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" },
+    { name: "VS Code", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" }
   ],
 
   // 3. GITHUB CONTRIBUTIONS
@@ -71,14 +79,14 @@ export const PORTFOLIO_DATA = {
     profileUrl: "https://github.com/Sakshi-Dodke"
   },
 
-  // 4. WHERE I'VE WORKED (expandable cards)
+  // 4. WHERE I'VE WORKED (most recent first)
   experience: [
     {
       company: "Anvenssa AI",
       role: "AI Engineer Intern",
       type: "Internship",
       dates: "March 2026 – September 2026",
-      location: "Shivajinagar, Pune, India",
+      location: "Shivajinagar, Pune",
       expandedByDefault: true,
       bullets: [
         "Developed and debugged 5+ browser automation features for Browser Agent, an enterprise automation product, using Python and Playwright.",
@@ -88,152 +96,120 @@ export const PORTFOLIO_DATA = {
     }
   ],
 
-  // 5. EDUCATION (expandable cards)
+  // 5. EDUCATION (most recent first)
   education: [
     {
-      college: "Your University / Institute of Technology", // [Replace with your College]
-      degree: "B.Tech in Computer Science & Engineering",
-      dates: "2022 – 2026",
-      grade: "CGPA: 8.8 / 10",
-      location: "Pune, India",
+      college: "Pimpri Chinchwad College of Engineering",
+      degree: "Bachelor of Technology – Computer Engineering",
+      dates: "2023 – 2026",
+      grade: "CGPA: 7.98",
+      location: "Pune, Maharashtra",
       expandedByDefault: true,
-      highlights: [
-        "Relevant coursework: Data Structures & Algorithms, Operating Systems, DBMS, Computer Networks.",
-        "Finalist at Smart India Hackathon / Campus Coding League.",
-        "Active member of the college developer & open-source club."
-      ]
+      highlights: []
+    },
+    {
+      college: "Bharati Vidyapeeth Institute of Technology",
+      degree: "Diploma – Computer Technology",
+      dates: "2020 – 2023",
+      grade: "Percentage: 89.49%",
+      location: "Kharghar, Navi Mumbai",
+      expandedByDefault: false,
+      highlights: []
     }
   ],
 
-  // 6. THINGS I'VE BUILT (projects grid)
+  // 6. THINGS I'VE BUILT (most recent first)
   projectsConfig: {
     initialVisibleCount: 4,
     moreLinkText: "View more projects"
   },
   projects: [
     {
-      title: "DevTrack — Issue & Sprint Tracker",
-      description: "A lightweight kanban and sprint analytics web app with keyboard shortcuts and real-time updates.",
-      tags: ["React", "Node.js", "PostgreSQL", "Tailwind"],
-      githubUrl: "https://github.com/Sakshi-Dodke",
-      demoUrl: "https://sakshi-dodke.github.io/Portfolio_New/",
-      screenshot: "assets/images/project-1.svg",
-      screenshotAlt: "Screenshot of DevTrack issue and sprint tracker interface"
-    },
-    {
-      title: "CloudNote — Markdown Knowledge Base",
-      description: "Fast offline-first markdown note editor with instant full-text search, tags, and export.",
-      tags: ["TypeScript", "Next.js", "IndexedDB"],
-      githubUrl: "https://github.com/Sakshi-Dodke",
+      title: "Multimodal Summarization System",
+      description:
+        "Built a multimodal summarization system for text, images, and videos using Python and 5 specialized agents in a modular architecture. Applied Monte Carlo Tree Search to evaluate and select the best candidate summary.",
+      tags: ["Python", "Multi-Agent Systems", "MCTS"],
+      githubUrl: "", // Add repository URL when available
       demoUrl: "",
-      screenshot: "assets/images/project-2.svg",
-      screenshotAlt: "Screenshot of CloudNote markdown editor"
+      screenshot: "assets/images/project-1.svg", // Replace with public/assets/images/project-1.png
+      screenshotAlt: "Multimodal Summarization System preview"
     },
     {
-      title: "API Pulse — Uptime Monitor",
-      description: "Automated endpoint health checker that logs response times and sends webhook alerts on downtime.",
-      tags: ["Python", "FastAPI", "Docker"],
-      githubUrl: "https://github.com/Sakshi-Dodke",
+      title: "RAG Chatbot",
+      description:
+        "Built a document-based question answering application using Python, LangChain, and ChromaDB with embedding-based retrieval. Tested retrieval relevance on 10 sample queries and tuned chunking to improve answer accuracy.",
+      tags: ["Python", "LangChain", "ChromaDB", "RAG"],
+      githubUrl: "", // Add repository URL when available
       demoUrl: "",
-      screenshot: "assets/images/project-3.svg",
-      screenshotAlt: "Screenshot of API Pulse uptime monitor dashboard"
+      screenshot: "assets/images/project-2.svg", // Replace with public/assets/images/project-2.png
+      screenshotAlt: "RAG Chatbot preview"
     },
     {
-      title: "Portfolio Website",
-      description: "Accessible single-page developer portfolio built with React + Vite, dark/light mode, and GitHub heatmap.",
-      tags: ["React", "Vite", "CSS3"],
-      githubUrl: "https://github.com/Sakshi-Dodke/Portfolio_New",
-      demoUrl: "https://sakshi-dodke.github.io/Portfolio_New/",
-      screenshot: "assets/images/project-4.svg",
-      screenshotAlt: "Screenshot of personal portfolio website"
-    },
-    {
-      title: "SnippetVault — Code Snippet CLI",
-      description: "Terminal tool to save, tag, and fuzzy-search reusable code snippets across projects.",
-      tags: ["Node.js", "CLI", "SQLite"],
-      githubUrl: "https://github.com/Sakshi-Dodke",
+      title: "Digital Bookshelf",
+      description:
+        "Developed a full-stack digital library application using React and MySQL with 5 features, including book management, voice navigation, and text-to-speech. Implemented user authentication, PDF uploads, and an admin dashboard.",
+      tags: ["React", "MySQL", "Full-Stack"],
+      githubUrl: "", // Add repository URL when available
       demoUrl: "",
-      screenshot: "assets/images/project-1.svg",
-      screenshotAlt: "Screenshot of SnippetVault CLI tool"
+      screenshot: "assets/images/project-3.svg", // Replace with public/assets/images/project-3.png
+      screenshotAlt: "Digital Bookshelf preview"
     }
   ],
 
-  // 7. ACHIEVEMENTS (photo carousel + expandable award list)
+  // 7. ACHIEVEMENTS (awards, hackathons, certifications)
   achievementsConfig: {
     initialVisibleCount: 2
   },
   achievements: [
     {
-      title: "1st Place — National Hackathon",
-      issuer: "TechFest 2025",
-      date: "Mar 2025",
-      description: "Built an AI-assisted accessibility checker in 24 hours out of 120+ participating teams.",
-      photo: "assets/images/achievement-1.svg",
-      photoAlt: "Winning team receiving first place trophy at TechFest 2025"
+      title: "Top 25 Teams — All India Women Tech Hackathon 2025",
+      issuer: "All India Women Tech Hackathon",
+      date: "2025",
+      description: "Ranked in the Top 25 teams at the All India Women Tech Hackathon 2025.",
+      photo: "assets/images/achievement-1.svg", // Replace with public/assets/images/achievement-1.jpg
+      photoAlt: "All India Women Tech Hackathon 2025"
     },
     {
-      title: "Open Source Contributor Spotlight",
-      issuer: "Hacktoberfest / OSS Community",
-      date: "Oct 2024",
-      description: "Merged 6+ pull requests improving documentation, test coverage, and UI accessibility.",
-      photo: "assets/images/achievement-2.svg",
-      photoAlt: "Open source contributor recognition badge"
+      title: "Amazon ML Summer School 2025",
+      issuer: "Amazon",
+      date: "2025",
+      description: "Certification — Amazon ML Summer School 2025.",
+      photo: "assets/images/achievement-2.svg", // Replace with public/assets/images/achievement-2.jpg
+      photoAlt: "Amazon ML Summer School 2025 certification"
     },
     {
-      title: "Dean's Merit List",
-      issuer: "Computer Science Department",
-      date: "2024",
-      description: "Recognized among the top 5% of the cohort for academic excellence.",
-      photo: "assets/images/achievement-1.svg",
-      photoAlt: "Academic merit certificate"
+      title: "Complete Java Megacourse",
+      issuer: "Udemy",
+      date: "",
+      description: "Certification — Complete Java Megacourse on Udemy.",
+      photo: "",
+      photoAlt: ""
+    },
+    {
+      title: "Data Structures and Algorithms",
+      issuer: "Udemy",
+      date: "",
+      description: "Certification — Data Structures and Algorithms on Udemy.",
+      photo: "",
+      photoAlt: ""
     }
   ],
 
-  // 8. COMMUNITY WORK (photo carousel + expandable cards)
+  // 8. COMMUNITY WORK
   community: [
     {
-      role: "Technical Lead",
-      organization: "Google Developer Groups on Campus",
-      dates: "Aug 2024 – Present",
+      role: "Team Lead",
+      organization: "ACM-W Student Chapter",
+      dates: "",
       expandedByDefault: true,
       description: [
-        "Organized 5+ hands-on workshops on Web Development, Git, and Cloud fundamentals for 200+ students.",
-        "Mentored first-year students during campus hackathons and project showcases."
+        "Led a 15-member team at ACM-W Student Chapter, organizing 3+ workshops and events with 100+ participants."
       ],
-      photo: "assets/images/community-1.svg",
-      photoAlt: "Leading a web development workshop for students"
-    },
-    {
-      role: "Volunteer Mentor",
-      organization: "CodeForGood Initiative",
-      dates: "Jan 2024 – Jul 2024",
-      expandedByDefault: false,
-      description: [
-        "Conducted weekend coding sessions introducing high-school students to HTML, CSS, and Python."
-      ],
-      photo: "assets/images/community-2.svg",
-      photoAlt: "Mentoring students during a weekend coding session"
+      photo: "assets/images/community-1.svg", // Replace with public/assets/images/community-1.jpg
+      photoAlt: "ACM-W Student Chapter workshops and events"
     }
   ],
 
-  // 9. THOUGHTS & WRITING
-  // Leave this array empty ([]) to hide the Thoughts & Writing section completely.
-  articles: [
-    {
-      title: "Designing Accessible Dark Mode Themes Without Losing Contrast",
-      readTime: "4 min read",
-      tags: ["CSS", "Accessibility", "UI"],
-      url: "https://medium.com/",
-      thumbnail: "assets/images/article-1.svg",
-      thumbnailAlt: "Cover illustration for article on accessible dark mode"
-    },
-    {
-      title: "What I Learned Optimizing Slow PostgreSQL Queries in Production",
-      readTime: "6 min read",
-      tags: ["Backend", "PostgreSQL", "Performance"],
-      url: "https://medium.com/",
-      thumbnail: "assets/images/article-2.svg",
-      thumbnailAlt: "Cover illustration for article on PostgreSQL optimization"
-    }
-  ]
+  // 9. THOUGHTS & WRITING (hidden automatically when empty)
+  articles: []
 };
