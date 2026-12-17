@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Community photo placeholder 1">
+  <rect width="800" height="450" fill="#171126"/>
+  <circle cx="330" cy="185" r="34" fill="#c084fc" fill-opacity="0.85"/>
+  <circle cx="400" cy="165" r="40" fill="#a855f7"/>
+  <circle cx="470" cy="185" r="34" fill="#c084fc" fill-opacity="0.85"/>
+  <path d="M275 280c0-32 25-54 55-54s55 22 55 54" fill="#c084fc" fill-opacity="0.45"/>
+  <path d="M335 285c0-38 29-64 65-64s65 26 65 64" fill="#a855f7" fill-opacity="0.75"/>
+  <path d="M415 280c0-32 25-54 55-54s55 22 55 54" fill="#c084fc" fill-opacity="0.45"/>
+  <text x="400" y="346" text-anchor="middle" fill="#e9d5ff" fill-opacity="0.7" font-family="system-ui, sans-serif" font-size="20">Replace with community photo (assets/images/community-1.jpg)</text>
+</svg>

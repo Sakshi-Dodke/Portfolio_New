@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Project screenshot placeholder 1">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#181226"/>
+      <stop offset="100%" stop-color="#2a1945"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g1)"/>
+  <rect x="48" y="42" width="704" height="366" rx="14" fill="#120e1c" stroke="#a855f7" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="80" cy="70" r="7" fill="#ef4444" fill-opacity="0.7"/>
+  <circle cx="104" cy="70" r="7" fill="#f59e0b" fill-opacity="0.7"/>
+  <circle cx="128" cy="70" r="7" fill="#10b981" fill-opacity="0.7"/>
+  <rect x="76" y="106" width="210" height="266" rx="10" fill="#1e1633"/>
+  <rect x="308" y="106" width="204" height="124" rx="10" fill="#271c42"/>
+  <rect x="532" y="106" width="192" height="124" rx="10" fill="#1e1633"/>
+  <rect x="308" y="248" width="416" height="124" rx="10" fill="#1e1633"/>
+  <rect x="96" y="130" width="120" height="14" rx="7" fill="#a855f7" fill-opacity="0.7"/>
+  <rect x="96" y="160" width="160" height="10" rx="5" fill="#e9d5ff" fill-opacity="0.22"/>
+  <rect x="96" y="182" width="140" height="10" rx="5" fill="#e9d5ff" fill-opacity="0.16"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Community photo placeholder 2">
+  <rect width="800" height="450" fill="#140f21"/>
+  <rect x="220" y="110" width="360" height="190" rx="16" fill="#23183d" stroke="#a855f7" stroke-width="2"/>
+  <rect x="260" y="150" width="180" height="16" rx="8" fill="#c084fc"/>
+  <rect x="260" y="184" width="260" height="12" rx="6" fill="#e9d5ff" fill-opacity="0.3"/>
+  <rect x="260" y="210" width="220" height="12" rx="6" fill="#e9d5ff" fill-opacity="0.2"/>
+  <text x="400" y="356" text-anchor="middle" fill="#e9d5ff" fill-opacity="0.7" font-family="system-ui, sans-serif" font-size="20">Replace with community photo (assets/images/community-2.jpg)</text>
+</svg>
