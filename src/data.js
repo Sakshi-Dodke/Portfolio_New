@@ -131,8 +131,8 @@ export const PORTFOLIO_DATA = {
       tags: ["Python", "Multi-Agent Systems", "MCTS"],
       githubUrl: "", // Add repository URL when available
       demoUrl: "",
-      screenshot: "assets/images/project-1.svg", // Replace with public/assets/images/project-1.png
-      screenshotAlt: "Multimodal Summarization System preview"
+      screenshot: "assets/images/project-1.jpg",
+      screenshotAlt: "Multimodal MCTS Summarizer interface screenshot"
     },
     {
       title: "RAG Chatbot",
