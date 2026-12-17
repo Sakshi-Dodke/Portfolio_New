@@ -176,22 +176,6 @@ export const PORTFOLIO_DATA = {
       description: "Certification — Amazon ML Summer School 2025.",
       photo: "assets/images/achievement-2.svg", // Replace with public/assets/images/achievement-2.jpg
       photoAlt: "Amazon ML Summer School 2025 certification"
-    },
-    {
-      title: "Complete Java Megacourse",
-      issuer: "Udemy",
-      date: "",
-      description: "Certification — Complete Java Megacourse on Udemy.",
-      photo: "",
-      photoAlt: ""
-    },
-    {
-      title: "Data Structures and Algorithms",
-      issuer: "Udemy",
-      date: "",
-      description: "Certification — Data Structures and Algorithms on Udemy.",
-      photo: "",
-      photoAlt: ""
     }
   ],
 
